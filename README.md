@@ -12,3 +12,14 @@ Build real projects, document everything, become an AI engineer.
 
 ## Log
 - Day 1: Created this repo.
+
+
+
+
+
+
+
+### Night 1 Log
+- Set up GitHub
+- Wrote README
+- Learned how to commit
